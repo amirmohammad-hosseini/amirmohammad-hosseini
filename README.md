@@ -12,6 +12,10 @@ I build back ends in **Go** and **MySQL**, and I care most about the moments whe
 
 Co-founder and CTO at [EGO](https://egoapp.ir). I design the API, run the servers, and write the tests that try to break it.
 
+### Open to work
+
+I'm looking for a back-end role (Go) on a team that works on hard problems: concurrency, data correctness, performance, reliability. I'm eager to learn from engineers better than me, and I learn fastest by building and breaking things. Happy to walk through any system I've built, including what I'd do differently.
+
 ### What I work with
 
 | | |
