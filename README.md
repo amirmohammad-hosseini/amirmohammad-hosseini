@@ -1,16 +1,32 @@
-## Hi there 👋
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img alt="Amirmohammad Hosseini, back-end developer" src="assets/banner-dark.svg" width="100%">
+</picture>
+</div>
 
-<!--
-**amirmohammad-hosseini/amirmohammad-hosseini** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About
 
-Here are some ideas to get you started:
+I build back ends in **Go** and **MySQL**, and I care most about the moments when many users hit the same thing at once: a payment limit, the last item in stock, a retried request. The goal is always the same: many requests in, one correct answer out.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Co-founder and CTO at [EGO](https://egoapp.ir). I design the API, run the servers, and write the tests that try to break it.
+
+### What I work with
+
+| | |
+|---|---|
+| **Language** | Go (Gin, GORM) |
+| **Data** | MySQL, Redis |
+| **Messaging** | NATS, Server-Sent Events, Web Push |
+| **Run it** | Docker, Linux, nginx, systemd, GitLab CI |
+| **I care about** | row locking, idempotency, rate limiting, `go test -race` |
+
+### Now
+
+- Back end of [EGO](https://egoapp.ir): chat, payments, admin panels
+- Writing small, focused Go projects on concurrency, with tests that prove the claims
+
+### Say hello
+
+Tehran, Iran  ·  [egoapp.ir](https://egoapp.ir)  ·  [LinkedIn](https://www.linkedin.com/in/amir-mohammad-hosseini-503915354)
